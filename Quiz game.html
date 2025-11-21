@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Its's Quiz Time!</title>
+    <link rel="stylesheet" href="css/quizgame.css">
+</head>
+<body>
+    <div class="container">
+
+        <div class="screen active" id="startscreen">
+            <h1>It's Quiz Time!</h1>
+            <p>Test your knowledge with fun quiz!</p>
+            <button id="start">Start Quiz</button>
+        </div>
+
+        <div class="screen" id="quizstart">
+            <div class="quizheader">
+                <div class="quizinfo">
+                    <p>Question <span id="currentquestion">1</span> of <span id="totalquestions">5</span>
+                    </p>
+
+                    <p>Score: <span id="score">0</span></p>
+                </div>
+                <h2 id="question-text">Question goes here</h2>
+            </div>
+
+            <div id="answercontainer" class="answercontainer">
+            </div>
+
+            <div class="pro11">
+
+            <div class="progressbar">
+                <div class="progress" id="progress"></div>
+            </div>
+            </div>
+        </div>
+
+        <div id="quizresult" class="screen">
+            <h1>Quiz Results!</h1>
+            <div class="resultinfo" id="resultinfo">
+                <p>You scored <span id="finalscore">0</span> out of <span id="maxscore">5</span></p><br>
+
+                <div id="resultmessage">Good job!</div>
+            </div>
+            <button id="Restart">Restart Quiz</button>
+        </div>
+
+    </div>
+
+
+<script src="javascript/quizgame.js"></script>
+</body>
+</html>
